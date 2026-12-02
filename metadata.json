@@ -1,0 +1,6 @@
+{
+  "name": "IDX AlphaPulse — Analisa Trading Saham Indonesia",
+  "description": "Sistem analisa trading saham Bursa Efek Indonesia (IDX) real-time dengan strategi multi-konfluensi profesional, verifikasi backtest winrate, serta notifikasi instan via Telegram dan Email.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
